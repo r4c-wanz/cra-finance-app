@@ -1,0 +1,9 @@
+.chart-card {
+  height: 100%;
+}
+
+.chart-card h3 {
+  margin-bottom: 15px;
+  color: #333;
+  text-align: center;
+}

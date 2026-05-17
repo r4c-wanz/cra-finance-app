@@ -1,0 +1,38 @@
+.sidebar {
+  width: 250px;
+  background-color: #34495e;
+  color: white;
+  height: 100%;
+}
+
+.sidebar-nav {
+  padding: 20px 0;
+}
+
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  padding: 12px 20px;
+  color: #ecf0f1;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.sidebar-item:hover {
+  background-color: #3c5a78;
+}
+
+.sidebar-item.active {
+  background-color: #3498db;
+  border-right: 3px solid #2980b9;
+}
+
+.sidebar-icon {
+  margin-right: 10px;
+  font-size: 1.2rem;
+}
+
+.sidebar-label {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
